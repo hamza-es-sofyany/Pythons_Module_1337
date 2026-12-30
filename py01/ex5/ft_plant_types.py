@@ -105,3 +105,30 @@ class Vegetable(Plant):
 
     def age(self) -> None:
         super().age()
+
+
+flow = Flower("Rose", 15.0, 10, 0.5, "red")
+tre = Tree("Oak", 200, 365, 1, 5)
+veget = Vegetable("Tomato", 5, 10, 2.1, "April")
+
+if __name__ == "__main__":
+    print("=== Garden Plant Types ===")
+
+    print("=== Flower")
+    flow.show()
+    print("[asking the rose to bloom]")
+    flow.bloom()
+    flow.show()
+
+    print("=== Tree")
+    tre.show()
+    print("[asking the oak to produce shade]")
+    tre.produce_shade()
+
+    print("=== Vegetable")
+    veget.show()
+    print("[make tomato grow and age for 20 days]")
+    for _ in range(20):
+        veget.grow()
+        veget.age()
+    veget.show()
